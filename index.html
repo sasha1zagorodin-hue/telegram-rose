@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#050307"><title>Для тебя 🌸</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#050307;color:#f4d8e9;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;min-height:100vh;overflow:hidden}.wrap{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 14px;gap:18px}.caption{font-size:17px;letter-spacing:2px;color:#d8b6ca;opacity:0;animation:show 1.2s .3s forwards}.stage{width:min(92vw,440px);height:min(48vh,390px);position:relative;display:grid;place-items:center}.rose{white-space:pre;text-align:center;font-size:clamp(10px,2.7vw,14px);line-height:1.08;letter-spacing:1px;color:#ff5ca8;text-shadow:0 0 5px #ff258d,0 0 13px #d90065,0 0 26px #8f0648;opacity:0;transform:scale(.65);animation:bloom 3s .8s cubic-bezier(.2,.8,.2,1) forwards, pulse 3s 4s ease-in-out infinite alternate}.spark{position:absolute;color:#ff9bc9;text-shadow:0 0 10px #ff2a91;animation:float 3s infinite ease-in-out;opacity:0}.s1{top:15%;left:15%;animation-delay:1s}.s2{right:12%;top:28%;animation-delay:1.7s}.s3{left:25%;bottom:16%;animation-delay:2.2s}.code{width:min(94vw,520px);max-height:28vh;overflow:hidden;border:1px solid #241321;border-radius:13px;background:#0c090e;box-shadow:0 0 28px #4a0b2b55;padding:13px 15px;color:#a98c9e;font-size:11px;line-height:1.55;opacity:0;animation:show 1s 2.8s forwards}.bar{color:#6b5967;margin-bottom:8px}.pink{color:#ed6ca8}.green{color:#91bd9b}.cursor{display:inline-block;width:7px;height:13px;background:#ff6aaa;vertical-align:middle;animation:blink .8s infinite}@keyframes show{to{opacity:1}}@keyframes bloom{to{opacity:1;transform:scale(1)}}@keyframes pulse{from{filter:brightness(.85)}to{filter:brightness(1.35)}}@keyframes float{0%,100%{transform:translateY(8px);opacity:.2}50%{transform:translateY(-10px);opacity:1}}@keyframes blink{50%{opacity:0}}
+</style></head>
+<body><main class="wrap"><div class="caption">для тебя: 🌸</div><div class="stage"><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">·</span><pre class="rose" id="rose"></pre></div><section class="code"><div class="bar">● ● ●　 bloom.py — main()</div><div><span class="pink">import</span> math</div><div><span class="pink">def</span> <span class="green">petal</span>(layer, i):</div><div>　angle = 2 * math.pi * i / 24</div><div>　return <span class="pink">"🌸"</span> * layer</div><div><span class="pink">for</span> layer <span class="pink">in</span> range(1, 8):</div><div>　print(<span class="green">"ты заслуживаешь хорошего"</span>)</div><div>　<span class="pink">time.sleep</span>(0.08)</div><div><span class="cursor"></span></div></section></main>
+<script>
+const art=`　　　　✿✿✿　　　　✿✿✿
+　　　✿✿✿✿✿　✿✿✿✿✿
+　　✿✿✿✿✿✿✿✿✿✿✿✿
+　　✿✿✿✿✿✿✿✿✿✿✿
+　　　✿✿✿✿✿✿✿✿✿
+　　　　✿✿✿✿✿✿✿
+　　　　　✿✿✿✿✿
+　　　　　　✿✿✿
+　　　　　　　✿
+　　　　　　　┃
+　　　　　╱　┃　╲
+　　　　╱　　┃　　╲
+　　　　　　　┃`;
+document.getElementById('rose').textContent=art;
+</script></body></html>
